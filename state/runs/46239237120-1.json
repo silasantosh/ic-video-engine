@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "status": "ok",
+  "completed_at": "2026-11-29T07:43:51.160883+00:00",
+  "new_entries": 4,
+  "queue_count": 645,
+  "sites": [
+    {
+      "site": "isorepublic-video",
+      "started_at": "2026-11-29T07:42:45.322900+00:00",
+      "finished_at": "2026-11-29T07:42:59.938754+00:00",
+      "new_entries": 0,
+      "fetched_pages": 0,
+      "status": "ok",
+      "errors": []
+    },
+    {
+      "site": "isorepublic",
+      "started_at": "2026-11-29T07:42:59.938773+00:00",
+      "finished_at": "2026-11-29T07:43:25.678605+00:00",
+      "new_entries": 2,
+      "fetched_pages": 2,
+      "status": "ok",
+      "errors": []
+    },
+    {
+      "site": "negativespace",
+      "started_at": "2026-11-29T07:43:25.678627+00:00",
+      "finished_at": "2026-11-29T07:43:51.159748+00:00",
+      "new_entries": 2,
+      "fetched_pages": 2,
+      "status": "ok",
+      "errors": []
+    }
+  ],
+  "run_url": "https://github.com/silasantosh/ic-video-engine/actions/runs/46239237120",
+  "observed_at": "2026-11-29T07:43:51.233446+00:00"
+}
