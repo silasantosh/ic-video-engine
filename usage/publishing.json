@@ -54,5 +54,12 @@
     "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/40274951638",
     "container_id": "18127792135820775",
     "media_id": "18056772401581400"
+  },
+  "2026-12-01-short-instagram": {
+    "state": "publishing",
+    "day": 57,
+    "at": "2026-12-01T12:31:18.697Z",
+    "run": "https://github.com/silasantosh/in-media-engine/actions/runs/46646647210",
+    "container_id": "18136185469820775"
   }
 }
