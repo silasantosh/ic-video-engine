@@ -1252,6 +1252,13 @@
     "date": "2026-12-01",
     "source": "https://impact-connect.in/guides/registration/",
     "note": "Guide step 4: Section 8 is incorporated through the MCA portal using SPICe+; it takes longer and has more annual compliance, but funders and companies often prefer it. Script repeats exactly that."
+   },
+   "visualApproved": {
+    "at": "2026-12-01",
+    "run": "https://github.com/silasantosh/in-media-engine/actions/runs/46645670653",
+    "sha256": "a3fb9168e397da812a68446a6a1235ce5afdcd4979d3ffb66b7869a5bede09c1",
+    "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 17.03s; full-size frames inspected - hook (Section 8 company), point card 2 (Incorporate through the MCA with SPICe+) and logo end card all render in frame and legible; audio non-silent (mean -24.2 dB, max -4.0 dB); on-video text matches the reviewed day 57 script (hook and points); whisper transcription not run in this environment, voice step completed from the same lines_hi.",
+    "publishApproved": "Standing user grant, originals verified on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07. Today re-confirmed via main agent relay 2026-12-01 ~17:46 IST: run one manual render for today's slot and confirm publish. No per-day review required by the grant; visual QA gate applied per post."
    }
   },
   {
