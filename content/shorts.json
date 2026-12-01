@@ -1,478 +1,1358 @@
 {
-  "calendarNote": "90-day calendar started 2026-10-06. Days 1-30: one app module a day. Days 31-60: guides (80G/12A, CSR-1, FCRA, registration). Days 61-90: how-to and recaps. Short at 12:30 PM IST, lesson at 6:30 PM IST.",
-  "startDate": "2026-10-06",
-  "days": [
-    {
-      "day": 1,
-      "module": "Funding",
-      "hook": "Grants for your NGO, in one place",
-      "points": [
-        "Open impact-connect.in and tap Funding",
-        "Filter grants by state, sector and amount",
-        "Save a grant to follow its deadlines"
-      ],
-      "lines_hi": [
-        "आपके NGO के लिए grants, सब एक जगह",
-        "impact-connect.in खोलिए और Funding पर जाएए",
-        "state, sector और amount से filter कीजिए",
-        "पसंद का grant save कीजिए, deadlines की updates पाते रहिए",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 2,
-      "module": "CSR Opportunities",
-      "hook": "Where companies post CSR projects",
-      "points": [
-        "Browse live CSR opportunities from companies",
-        "Check eligibility before you apply",
-        "Keep your 80G and 12A details ready"
-      ],
-      "lines_hi": [
-        "companies अपने CSR projects यहाँ post करती हैं",
-        "live CSR opportunities देखिए",
-        "apply करने से पहले eligibility ज़रूर check कीजिए",
-        "अपने 80G और 12A documents तैयार रखिए",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 3,
-      "module": "Schemes",
-      "hook": "Government schemes, decoded for NGOs",
-      "points": [
-        "Search central and state schemes in one list",
-        "Read who can apply and what documents you need",
-        "Save schemes to revisit before the deadline"
-      ],
-      "lines_hi": [
-        "सरकारी schemes, आसान भाषा में",
-        "central और state schemes एक ही list में",
-        "कौन apply कर सकता है और कौन से documents चाहिए, पढ़िए",
-        "deadline से पहले scheme save कर लीजिए",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 4,
-      "module": "Volunteering",
-      "hook": "Find volunteers who actually show up",
-      "points": [
-        "Post your volunteer need in two minutes",
-        "Volunteers near you see it first",
-        "Track sign-ups from your dashboard"
-      ],
-      "lines_hi": [
-        "ऐसे volunteers पाइए जो सच में आते हैं",
-        "अपनी volunteer ज़रूरत दो मिनट में post कीजिए",
-        "आपके आस-पास के volunteers इसे सबसे पहले देखेंगे",
-        "dashboard से sign-ups track कीजिए",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 5,
-      "module": "Experts",
-      "hook": "Stuck on compliance? Ask an expert",
-      "points": [
-        "Open the Experts door on Impact Connect",
-        "Find people who know FCRA, 80G and CSR-1",
-        "Send your question directly, free"
-      ],
-      "lines_hi": [
-        "compliance में अटके हैं? expert से पूछिए",
-        "Impact Connect पर Experts खोलिए",
-        "FCRA, 80G और CSR-1 जानने वाले लोग मिलेंगे",
-        "अपना सवाल सीधे भेजिए, बिल्कुल free",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 6,
-      "module": "Donate",
-      "hook": "Donate to verified NGOs in your state",
-      "points": [
-        "Every NGO on Impact Connect is verified first",
-        "Pick a cause you care about",
-        "Donate directly - no middleman cut"
-      ],
-      "lines_hi": [
-        "अपने state के verified NGOs को donate कीजिए",
-        "Impact Connect पर हर NGO पहले verify होता है",
-        "अपनी पसंद की cause चुनिए",
-        "सीधे donate कीजिए, बिना किसी cut के",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 7,
-      "module": "Learn",
-      "hook": "Learn NGO skills in 5-minute lessons",
-      "points": [
-        "Open Learn from the home screen",
-        "Short lessons on fundraising and compliance",
-        "Come back daily - new lessons keep coming"
-      ],
-      "lines_hi": [
-        "पाँच मिनट की lessons में NGO skills सीखिए",
-        "home screen से Learn खोलिए",
-        "fundraising और compliance की छोटी lessons",
-        "रोज़ आइए, नई lessons आती रहती हैं",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 8,
-      "module": "Daan",
-      "hook": "Your old things can fund a cause",
-      "points": [
-        "List items you no longer need on Daan",
-        "NGOs request what they can use",
-        "Hand it over and see where it went"
-      ],
-      "lines_hi": [
-        "आपकी पुरानी चीज़ें किसी cause के काम आ सकती हैं",
-        "जो चीज़ें ज़रूरत नहीं, उन्हें Daan पर list कीजिए",
-        "NGOs request करेंगे जो उन्हें काम आए",
-        "सौंप दीजिए और देखिए वह कहाँ पहुँची",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 9,
-      "module": "People",
-      "hook": "Offer your time and skills",
-      "points": [
-        "Open People on impact-connect.in",
-        "Use the secure form to offer your skills",
-        "Submissions are checked before they appear"
-      ],
-      "lines_hi": [
-        "अपना समय और हुनर समाज के काम लाइए",
-        "impact-connect.in पर People खोलिए",
-        "secure form से अपनी skills की जानकारी भेजिए",
-        "जानकारी जाँच के बाद ही दिखाई जाती है",
-        "आज ही impact-connect.in खोलिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-14",
-        "source": "https://impact-connect.in/people",
-        "note": "Live page has 0 consented profiles; private review before publication; no account required."
-      },
-      "visualApproved": {
-        "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/38517118421",
-        "artifact_sha256": "63ef07af9942ba04b9017a7473810cb6b247fc92374a196d3634fc6764fd283b",
-        "checked": "2026-10-14",
-        "audio": "Hindi transcript matches reviewed script; no silent audio",
-        "visual": "1080x1920 actual voiced artifact inspected: hook, cards, logo, end card fit"
-      }
-    },
-    {
-      "day": 10,
-      "module": "Probono",
-      "hook": "Plan your nonprofit website",
-      "points": [
-        "Open Probono on impact-connect.in",
-        "Use the step-by-step website checklist",
-        "Enter your own domain and hosting quotes"
-      ],
-      "lines_hi": [
-        "अपने nonprofit की website की योजना बनाइए",
-        "impact-connect.in पर Probono खोलिए",
-        "website की step by step checklist पढ़िए",
-        "domain और hosting के अपने quotes लिखिए",
-        "जानकारी जाँचकर ही अगला कदम उठाइए"
-      ],
-      "reviewed": {
-        "date": "2026-10-15",
-        "source": "https://impact-connect.in/probono",
-        "note": "Live page is software-offer directory with 0 offers plus website checklist and cost inputs; not a professional-request marketplace."
-      },
-      "visualApproved": {
-        "at": "2026-10-15",
-        "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/38680945332",
-        "sha256": "2c7d4dbdea48da2d78b495a8b8bb7e01cca193653f015927f552596ec0014a4e",
-        "note": "Actual voiced MP4 sampled frames inspected: hook, 3 cards, logo/end card fit. Audio transcript matches source-correct script. Hindi Sarvam."
-      }
-    },
-    {
-      "day": 11,
-      "module": "Nonprofits",
-      "hook": "A directory of source-labelled NGOs",
-      "points": [
-        "Search by state and sector in Nonprofits",
-        "Every record shows its source",
-        "Free to browse on Impact Connect"
-      ],
-      "lines_hi": [
-        "source-labelled NGOs की बड़ी directory",
-        "Nonprofits में state और sector से खोजिए",
-        "हर record का source साफ़ दिखता है",
-        "सब कुछ free है",
-        "आज ही impact-connect.in खोलिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-21",
-        "source": "https://impact-connect.in/nonprofits/",
-        "note": "Live page is a source-labelled nonprofit directory browsable by state, sector and location. It does NOT claim verified profiles and has no list-your-own-NGO route; script lines corrected to match."
-      }
-    },
-    {
-      "day": 12,
-      "module": "Events",
-      "hook": "Social sector events in one calendar",
-      "points": [
-        "See events happening near you",
-        "Workshops, drives, meets - all here",
-        "Post your own event too"
-      ],
-      "lines_hi": [
-        "social sector के events, एक calendar में",
-        "अपने शहर के आस-पास के events देखिए",
-        "workshops, drives, meets, सब यहीं",
-        "अपना event भी post कीजिए",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 13,
-      "module": "Disaster Response",
-      "hook": "Help reaches the right place in a disaster",
-      "points": [
-        "See live updates in Disaster Response",
-        "Ground reports and needs are verified",
-        "Join a response, alone or with your team"
-      ],
-      "lines_hi": [
-        "आपदा के समय, मदद सही जगह तक पहुँचे",
-        "Disaster Response में live updates देखिए",
-        "ground reports और ज़रूरतें verified होती हैं",
-        "response में जुड़िए, अकेले या अपनी team के साथ",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 14,
-      "module": "Changemakers",
-      "hook": "Stories of people making change",
-      "points": [
-        "Meet real heroes in Changemakers",
-        "Take inspiration from their work",
-        "Share your own story too"
-      ],
-      "lines_hi": [
-        "बदलाव लाने वालों की कहानियाँ",
-        "Changemakers में असली heroes से मिलिए",
-        "उनके काम से प्रेरणा लीजिए",
-        "अपनी कहानी भी share कीजिए",
-        "आज ही impact-connect.in खोलिए"
-      ]
-    },
-    {
-      "day": 15,
-      "module": "Opportunities",
-      "hook": "Social sector jobs and internships in one place",
-      "points": [
-        "Open Opportunities on impact-connect.in",
-        "Filter by Type: job, internship, fellowship and more",
-        "Apply only through the official source after checking its rules"
-      ],
-      "lines_hi": [
-        "social sector की jobs और internships एक ही जगह देखिए",
-        "impact-connect.in पर Opportunities खोलिए",
-        "पहले Type filter चुनिए: job, internship या fellowship",
-        "हर listing का source और review date दिखता है",
-        "apply हमेशा official source से, नियम जाँचकर कीजिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-21",
-        "source": "https://impact-connect.in/opportunities",
-        "note": "Live app: Opportunities lists jobs, internships, fellowships, contracts and freelance projects from official sources with a Type filter first. Site's own words: it verifies the published source and review date but is not the employer and does not guarantee role, selection or salary; apply only through the official source after checking current rules. Script mirrors this and claims nothing more."
-      }
-    },
-    {
-      "day": 16,
-      "module": "Learn",
-      "hook": "Free courses for nonprofit skills",
-      "points": [
-        "Open Learn on impact-connect.in",
-        "Pick free courses and guides by cause",
-        "Open the official provider page to start"
-      ],
-      "lines_hi": [
-        "nonprofit काम की skills मुफ़्त में सीखिए",
-        "impact-connect.in पर Learn खोलिए",
-        "free courses और guides अपने cause से चुनिए",
-        "जैसे Open University के OpenLearn courses",
-        "शुरू करने के लिए official provider page खोलिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-21",
-        "source": "https://impact-connect.in/learn",
-        "note": "Live app: Learn lists resources with provider, type, access and cause fields, marked Official source reviewed; includes free The Open University OpenLearn courses (access: Free), e.g. Introducing the voluntary sector and leadership practice. Script only claims free courses exist and to start from the official provider page."
-      }
-    },
-    {
-      "day": 17,
-      "module": "Volunteering",
-      "hook": "Choose a cause, volunteer your way",
-      "points": [
-        "Open Volunteering on impact-connect.in",
-        "Filter opportunities by SDG cause and state",
-        "You choose what details to share; sharing is private"
-      ],
-      "lines_hi": [
-        "अपनी पसंद की cause चुनकर volunteer कीजिए",
-        "impact-connect.in पर Volunteering खोलिए",
-        "SDG cause और state से opportunities छाँटिए",
-        "कौन सी details share हों, ये आप तय करते हैं",
-        "आज ही impact-connect.in खोलिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-21",
-        "source": "https://impact-connect.in/volunteering",
-        "note": "Live app: Volunteering lists opportunities with organisation, state/district, SDG cause filter and official source links with verified dates. Consent flow copy: volunteer re-confirms which private fields may be shared; approved details are shared privately. Script mirrors this consent model without promising placements."
-      },
-      "visualApproved": {
-        "at": "2026-10-21",
-        "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/39578799412",
-        "sha256": "d849000fa89fdf61125492a2257e4fd3dca337cb22e3c828a9eea8b99434760f",
-        "note": "Actual voiced MP4 contact-sheet inspected: hook, 3 cards, logo end card fit 1080x1920. Audio non-silent; Hindi transcript matches reviewed Volunteering script.",
-        "drive": "https://drive.google.com/file/d/1F1JlTNtw5jFAML7BYSg-OXElIdzped0R/view",
-        "publishApproved": "User confirmed on his WhatsApp channel 2026-10-21 21:24:20 IST: YES (tick reaction, inbound channel event) to 'day-17 Short posts to Instagram at 12:30 PM, YouTube in the evening. OK?', relayed by main agent 21:24:23 IST. Standing authority verbatim: 2026-10-05 20:53 IST 'YouTube and instagram 2 videos everyday' + 20:54 'Upload everyday even if I review or not'."
-      }
-    },
-    {
-      "day": 18,
-      "module": "Events",
-      "hook": "Workshops and events for the social sector",
-      "points": [
-        "Open Events on impact-connect.in",
-        "Browse reviewed workshops and training",
-        "Dates and prices can change; check the organiser first"
-      ],
-      "lines_hi": [
-        "social sector के workshops और events देखिए",
-        "impact-connect.in पर Events खोलिए",
-        "reviewed workshops और training एक जगह",
-        "date और price बदल सकते हैं",
-        "register से पहले organiser से ज़रूर confirm कीजिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-21",
-        "source": "https://impact-connect.in/events",
-        "note": "Live page words: Reviewed workshops, training and events. Dates and prices may change; check the organiser before registering. Script repeats exactly that caution."
-      },
-      "visualApproved": {
-        "at": "2026-10-23",
-        "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/39954703697",
-        "sha256": "c987cdf0fdcf94e132d90b14877b8ddfd67a495a70ae86006de8554a8108a68d",
-        "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 16.04s; contact-sheet inspected - hook, cards 1-3, logo end card all render in frame; audio non-silent (mean -24.1 dB); transcript matches reviewed Events script exactly incl. organiser-confirm caution.",
-        "drive": "https://drive.google.com/file/d/1sWkRBbeOc8m5gRyvZ5iPptO5TZAJSJea/view",
-        "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
-      }
-    },
-    {
-      "day": 19,
-      "module": "Funding",
-      "hook": "Funding opportunities for your NGO, in one place",
-      "points": [
-        "Open Funding on impact-connect.in",
-        "Browse nonprofit funding opportunities",
-        "Apply through the official source link"
-      ],
-      "lines_hi": [
-        "आपके NGO के लिए funding opportunities देखिए",
-        "impact-connect.in पर Funding खोलिए",
-        "nonprofit funding opportunities एक जगह",
-        "हर opportunity के साथ official source link",
-        "apply करने से पहले official source ज़रूर देखिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-24",
-        "source": "https://impact-connect.in/funding",
-        "note": "Live page words: Browse nonprofit funding opportunities and official source links. Script repeats exactly that and sends viewers to the official source before applying."
-      },
-      "visualApproved": {
-        "at": "2026-10-24",
-        "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/40066436799",
-        "sha256": "c8727c5120086005b1223d74f6ab1d749c4158d6e03577b26bdd550f370d6b22",
-        "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 16.93s; contact-sheet plus settled full-size frames inspected - hook, cards 1-3 and logo end card all render in frame and legible; audio non-silent (mean -23.8 dB, max -3.9 dB); transcript matches reviewed Funding script exactly including official-source caution.",
-        "drive": "https://drive.google.com/file/d/1KdccIlrgQ5jyB76nmSYhkJvELHzk5O21/view",
-        "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
-      }
-    },
-    {
-      "day": 20,
-      "module": "CSR Opportunities",
-      "hook": "CSR projects and proposals, in one place",
-      "points": [
-        "Open CSR on impact-connect.in",
-        "Browse CSR information and proposal sources",
-        "Listings do not establish eligibility"
-      ],
-      "lines_hi": [
-        "CSR projects और proposals एक जगह देखिए",
-        "impact-connect.in पर CSR खोलिए",
-        "CSR information और published proposal sources मिलते हैं",
-        "याद रखिए, listing होना eligibility नहीं है",
-        "apply करने से पहले eligibility ज़रूर check कीजिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-25",
-        "source": "https://impact-connect.in/csr",
-        "note": "Live page words: CSR information and published proposal sources. Listings and registration data do not establish eligibility. Script repeats exactly that caution."
-      },
-      "visualApproved": {
-        "at": "2026-10-25",
-        "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/40165521931",
-        "sha256": "7493d7da37a1b60b571c4e46e38c246b3744765a6d3424013a94e0aea23462fd",
-        "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 17.97s; contact-sheet plus settled full-size frames inspected - hook, cards 1-3 and logo end card all render in frame and legible; audio non-silent (mean -23.8 dB, max -4.0 dB); transcript matches reviewed CSR script exactly including eligibility caution.",
-        "drive": "https://drive.google.com/file/d/1KNBRQYvQwFhKL2pq71cAeU1ebVRnxtXW/view",
-        "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
-      }
-    },
-    {
-      "day": 21,
-      "module": "Schemes",
-      "hook": "Government schemes, in plain words",
-      "points": [
-        "Open Schemes on impact-connect.in",
-        "Welfare schemes from official sources",
-        "Apply on the official portal"
-      ],
-      "lines_hi": [
-        "सरकारी schemes अब सरल शब्दों में",
-        "impact-connect.in पर Schemes खोलिए",
-        "official sources की welfare schemes एक जगह",
-        "हर scheme reviewed source के साथ",
-        "apply करने से पहले official portal पर eligibility ज़रूर check कीजिए"
-      ],
-      "reviewed": {
-        "date": "2026-10-26",
-        "source": "https://impact-connect.in/schemes",
-        "note": "Live page words: Government schemes, in plain words. Welfare schemes from official sources, reviewed before listing. Check eligibility and apply on the official portal. Script repeats exactly that; source count omitted as a stale-able number."
-      },
-      "visualApproved": {
-        "at": "2026-10-26",
-        "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/40274190480",
-        "sha256": "fa2331ccbbef4b1db774c01d4719c3ce0328bc32aada4aae2e02507f136008d9",
-        "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 17.2s; contact-sheet plus settled full-size frames inspected - hook, cards 1-3 and logo end card all render in frame and legible; audio non-silent (mean -24.2 dB, max -4.7 dB); transcript matches reviewed Schemes script exactly incl. official-portal eligibility caution (local whisper, platform transcription capped).",
-        "drive": "https://drive.google.com/file/d/1t_ssCkgtH82aHktkljEo5tTaxrmK4IqS/view",
-        "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
-      }
-    }
-  ],
-  "tts": {
-    "short": {
-      "speaker": "shreya",
-      "language": "hi-IN"
-    },
-    "lesson": {
-      "speaker": "shubh",
-      "language": "hi-IN"
-    },
-    "model": "bulbul:v3",
-    "sampleRate": 24000
+ "calendarNote": "90-day calendar started 2026-10-06. Days 1-30: one app module a day. Days 31-60: guides (80G/12A, CSR-1, FCRA, registration). Days 61-90: how-to and recaps. Short at 12:30 PM IST, lesson at 6:30 PM IST.",
+ "startDate": "2026-10-06",
+ "days": [
+  {
+   "day": 1,
+   "module": "Funding",
+   "hook": "Grants for your NGO, in one place",
+   "points": [
+    "Open impact-connect.in and tap Funding",
+    "Filter grants by state, sector and amount",
+    "Save a grant to follow its deadlines"
+   ],
+   "lines_hi": [
+    "आपके NGO के लिए grants, सब एक जगह",
+    "impact-connect.in खोलिए और Funding पर जाएए",
+    "state, sector और amount से filter कीजिए",
+    "पसंद का grant save कीजिए, deadlines की updates पाते रहिए",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 2,
+   "module": "CSR Opportunities",
+   "hook": "Where companies post CSR projects",
+   "points": [
+    "Browse live CSR opportunities from companies",
+    "Check eligibility before you apply",
+    "Keep your 80G and 12A details ready"
+   ],
+   "lines_hi": [
+    "companies अपने CSR projects यहाँ post करती हैं",
+    "live CSR opportunities देखिए",
+    "apply करने से पहले eligibility ज़रूर check कीजिए",
+    "अपने 80G और 12A documents तैयार रखिए",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 3,
+   "module": "Schemes",
+   "hook": "Government schemes, decoded for NGOs",
+   "points": [
+    "Search central and state schemes in one list",
+    "Read who can apply and what documents you need",
+    "Save schemes to revisit before the deadline"
+   ],
+   "lines_hi": [
+    "सरकारी schemes, आसान भाषा में",
+    "central और state schemes एक ही list में",
+    "कौन apply कर सकता है और कौन से documents चाहिए, पढ़िए",
+    "deadline से पहले scheme save कर लीजिए",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 4,
+   "module": "Volunteering",
+   "hook": "Find volunteers who actually show up",
+   "points": [
+    "Post your volunteer need in two minutes",
+    "Volunteers near you see it first",
+    "Track sign-ups from your dashboard"
+   ],
+   "lines_hi": [
+    "ऐसे volunteers पाइए जो सच में आते हैं",
+    "अपनी volunteer ज़रूरत दो मिनट में post कीजिए",
+    "आपके आस-पास के volunteers इसे सबसे पहले देखेंगे",
+    "dashboard से sign-ups track कीजिए",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 5,
+   "module": "Experts",
+   "hook": "Stuck on compliance? Ask an expert",
+   "points": [
+    "Open the Experts door on Impact Connect",
+    "Find people who know FCRA, 80G and CSR-1",
+    "Send your question directly, free"
+   ],
+   "lines_hi": [
+    "compliance में अटके हैं? expert से पूछिए",
+    "Impact Connect पर Experts खोलिए",
+    "FCRA, 80G और CSR-1 जानने वाले लोग मिलेंगे",
+    "अपना सवाल सीधे भेजिए, बिल्कुल free",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 6,
+   "module": "Donate",
+   "hook": "Donate to verified NGOs in your state",
+   "points": [
+    "Every NGO on Impact Connect is verified first",
+    "Pick a cause you care about",
+    "Donate directly - no middleman cut"
+   ],
+   "lines_hi": [
+    "अपने state के verified NGOs को donate कीजिए",
+    "Impact Connect पर हर NGO पहले verify होता है",
+    "अपनी पसंद की cause चुनिए",
+    "सीधे donate कीजिए, बिना किसी cut के",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 7,
+   "module": "Learn",
+   "hook": "Learn NGO skills in 5-minute lessons",
+   "points": [
+    "Open Learn from the home screen",
+    "Short lessons on fundraising and compliance",
+    "Come back daily - new lessons keep coming"
+   ],
+   "lines_hi": [
+    "पाँच मिनट की lessons में NGO skills सीखिए",
+    "home screen से Learn खोलिए",
+    "fundraising और compliance की छोटी lessons",
+    "रोज़ आइए, नई lessons आती रहती हैं",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 8,
+   "module": "Daan",
+   "hook": "Your old things can fund a cause",
+   "points": [
+    "List items you no longer need on Daan",
+    "NGOs request what they can use",
+    "Hand it over and see where it went"
+   ],
+   "lines_hi": [
+    "आपकी पुरानी चीज़ें किसी cause के काम आ सकती हैं",
+    "जो चीज़ें ज़रूरत नहीं, उन्हें Daan पर list कीजिए",
+    "NGOs request करेंगे जो उन्हें काम आए",
+    "सौंप दीजिए और देखिए वह कहाँ पहुँची",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 9,
+   "module": "People",
+   "hook": "Offer your time and skills",
+   "points": [
+    "Open People on impact-connect.in",
+    "Use the secure form to offer your skills",
+    "Submissions are checked before they appear"
+   ],
+   "lines_hi": [
+    "अपना समय और हुनर समाज के काम लाइए",
+    "impact-connect.in पर People खोलिए",
+    "secure form से अपनी skills की जानकारी भेजिए",
+    "जानकारी जाँच के बाद ही दिखाई जाती है",
+    "आज ही impact-connect.in खोलिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-14",
+    "source": "https://impact-connect.in/people",
+    "note": "Live page has 0 consented profiles; private review before publication; no account required."
+   },
+   "visualApproved": {
+    "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/38517118421",
+    "artifact_sha256": "63ef07af9942ba04b9017a7473810cb6b247fc92374a196d3634fc6764fd283b",
+    "checked": "2026-10-14",
+    "audio": "Hindi transcript matches reviewed script; no silent audio",
+    "visual": "1080x1920 actual voiced artifact inspected: hook, cards, logo, end card fit"
+   }
+  },
+  {
+   "day": 10,
+   "module": "Probono",
+   "hook": "Plan your nonprofit website",
+   "points": [
+    "Open Probono on impact-connect.in",
+    "Use the step-by-step website checklist",
+    "Enter your own domain and hosting quotes"
+   ],
+   "lines_hi": [
+    "अपने nonprofit की website की योजना बनाइए",
+    "impact-connect.in पर Probono खोलिए",
+    "website की step by step checklist पढ़िए",
+    "domain और hosting के अपने quotes लिखिए",
+    "जानकारी जाँचकर ही अगला कदम उठाइए"
+   ],
+   "reviewed": {
+    "date": "2026-10-15",
+    "source": "https://impact-connect.in/probono",
+    "note": "Live page is software-offer directory with 0 offers plus website checklist and cost inputs; not a professional-request marketplace."
+   },
+   "visualApproved": {
+    "at": "2026-10-15",
+    "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/38680945332",
+    "sha256": "2c7d4dbdea48da2d78b495a8b8bb7e01cca193653f015927f552596ec0014a4e",
+    "note": "Actual voiced MP4 sampled frames inspected: hook, 3 cards, logo/end card fit. Audio transcript matches source-correct script. Hindi Sarvam."
+   }
+  },
+  {
+   "day": 11,
+   "module": "Nonprofits",
+   "hook": "A directory of source-labelled NGOs",
+   "points": [
+    "Search by state and sector in Nonprofits",
+    "Every record shows its source",
+    "Free to browse on Impact Connect"
+   ],
+   "lines_hi": [
+    "source-labelled NGOs की बड़ी directory",
+    "Nonprofits में state और sector से खोजिए",
+    "हर record का source साफ़ दिखता है",
+    "सब कुछ free है",
+    "आज ही impact-connect.in खोलिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-21",
+    "source": "https://impact-connect.in/nonprofits/",
+    "note": "Live page is a source-labelled nonprofit directory browsable by state, sector and location. It does NOT claim verified profiles and has no list-your-own-NGO route; script lines corrected to match."
+   }
+  },
+  {
+   "day": 12,
+   "module": "Events",
+   "hook": "Social sector events in one calendar",
+   "points": [
+    "See events happening near you",
+    "Workshops, drives, meets - all here",
+    "Post your own event too"
+   ],
+   "lines_hi": [
+    "social sector के events, एक calendar में",
+    "अपने शहर के आस-पास के events देखिए",
+    "workshops, drives, meets, सब यहीं",
+    "अपना event भी post कीजिए",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 13,
+   "module": "Disaster Response",
+   "hook": "Help reaches the right place in a disaster",
+   "points": [
+    "See live updates in Disaster Response",
+    "Ground reports and needs are verified",
+    "Join a response, alone or with your team"
+   ],
+   "lines_hi": [
+    "आपदा के समय, मदद सही जगह तक पहुँचे",
+    "Disaster Response में live updates देखिए",
+    "ground reports और ज़रूरतें verified होती हैं",
+    "response में जुड़िए, अकेले या अपनी team के साथ",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 14,
+   "module": "Changemakers",
+   "hook": "Stories of people making change",
+   "points": [
+    "Meet real heroes in Changemakers",
+    "Take inspiration from their work",
+    "Share your own story too"
+   ],
+   "lines_hi": [
+    "बदलाव लाने वालों की कहानियाँ",
+    "Changemakers में असली heroes से मिलिए",
+    "उनके काम से प्रेरणा लीजिए",
+    "अपनी कहानी भी share कीजिए",
+    "आज ही impact-connect.in खोलिए"
+   ]
+  },
+  {
+   "day": 15,
+   "module": "Opportunities",
+   "hook": "Social sector jobs and internships in one place",
+   "points": [
+    "Open Opportunities on impact-connect.in",
+    "Filter by Type: job, internship, fellowship and more",
+    "Apply only through the official source after checking its rules"
+   ],
+   "lines_hi": [
+    "social sector की jobs और internships एक ही जगह देखिए",
+    "impact-connect.in पर Opportunities खोलिए",
+    "पहले Type filter चुनिए: job, internship या fellowship",
+    "हर listing का source और review date दिखता है",
+    "apply हमेशा official source से, नियम जाँचकर कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-21",
+    "source": "https://impact-connect.in/opportunities",
+    "note": "Live app: Opportunities lists jobs, internships, fellowships, contracts and freelance projects from official sources with a Type filter first. Site's own words: it verifies the published source and review date but is not the employer and does not guarantee role, selection or salary; apply only through the official source after checking current rules. Script mirrors this and claims nothing more."
+   }
+  },
+  {
+   "day": 16,
+   "module": "Learn",
+   "hook": "Free courses for nonprofit skills",
+   "points": [
+    "Open Learn on impact-connect.in",
+    "Pick free courses and guides by cause",
+    "Open the official provider page to start"
+   ],
+   "lines_hi": [
+    "nonprofit काम की skills मुफ़्त में सीखिए",
+    "impact-connect.in पर Learn खोलिए",
+    "free courses और guides अपने cause से चुनिए",
+    "जैसे Open University के OpenLearn courses",
+    "शुरू करने के लिए official provider page खोलिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-21",
+    "source": "https://impact-connect.in/learn",
+    "note": "Live app: Learn lists resources with provider, type, access and cause fields, marked Official source reviewed; includes free The Open University OpenLearn courses (access: Free), e.g. Introducing the voluntary sector and leadership practice. Script only claims free courses exist and to start from the official provider page."
+   }
+  },
+  {
+   "day": 17,
+   "module": "Volunteering",
+   "hook": "Choose a cause, volunteer your way",
+   "points": [
+    "Open Volunteering on impact-connect.in",
+    "Filter opportunities by SDG cause and state",
+    "You choose what details to share; sharing is private"
+   ],
+   "lines_hi": [
+    "अपनी पसंद की cause चुनकर volunteer कीजिए",
+    "impact-connect.in पर Volunteering खोलिए",
+    "SDG cause और state से opportunities छाँटिए",
+    "कौन सी details share हों, ये आप तय करते हैं",
+    "आज ही impact-connect.in खोलिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-21",
+    "source": "https://impact-connect.in/volunteering",
+    "note": "Live app: Volunteering lists opportunities with organisation, state/district, SDG cause filter and official source links with verified dates. Consent flow copy: volunteer re-confirms which private fields may be shared; approved details are shared privately. Script mirrors this consent model without promising placements."
+   },
+   "visualApproved": {
+    "at": "2026-10-21",
+    "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/39578799412",
+    "sha256": "d849000fa89fdf61125492a2257e4fd3dca337cb22e3c828a9eea8b99434760f",
+    "note": "Actual voiced MP4 contact-sheet inspected: hook, 3 cards, logo end card fit 1080x1920. Audio non-silent; Hindi transcript matches reviewed Volunteering script.",
+    "drive": "https://drive.google.com/file/d/1F1JlTNtw5jFAML7BYSg-OXElIdzped0R/view",
+    "publishApproved": "User confirmed on his WhatsApp channel 2026-10-21 21:24:20 IST: YES (tick reaction, inbound channel event) to 'day-17 Short posts to Instagram at 12:30 PM, YouTube in the evening. OK?', relayed by main agent 21:24:23 IST. Standing authority verbatim: 2026-10-05 20:53 IST 'YouTube and instagram 2 videos everyday' + 20:54 'Upload everyday even if I review or not'."
+   }
+  },
+  {
+   "day": 18,
+   "module": "Events",
+   "hook": "Workshops and events for the social sector",
+   "points": [
+    "Open Events on impact-connect.in",
+    "Browse reviewed workshops and training",
+    "Dates and prices can change; check the organiser first"
+   ],
+   "lines_hi": [
+    "social sector के workshops और events देखिए",
+    "impact-connect.in पर Events खोलिए",
+    "reviewed workshops और training एक जगह",
+    "date और price बदल सकते हैं",
+    "register से पहले organiser से ज़रूर confirm कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-21",
+    "source": "https://impact-connect.in/events",
+    "note": "Live page words: Reviewed workshops, training and events. Dates and prices may change; check the organiser before registering. Script repeats exactly that caution."
+   },
+   "visualApproved": {
+    "at": "2026-10-23",
+    "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/39954703697",
+    "sha256": "c987cdf0fdcf94e132d90b14877b8ddfd67a495a70ae86006de8554a8108a68d",
+    "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 16.04s; contact-sheet inspected - hook, cards 1-3, logo end card all render in frame; audio non-silent (mean -24.1 dB); transcript matches reviewed Events script exactly incl. organiser-confirm caution.",
+    "drive": "https://drive.google.com/file/d/1sWkRBbeOc8m5gRyvZ5iPptO5TZAJSJea/view",
+    "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
+   }
+  },
+  {
+   "day": 19,
+   "module": "Funding",
+   "hook": "Funding opportunities for your NGO, in one place",
+   "points": [
+    "Open Funding on impact-connect.in",
+    "Browse nonprofit funding opportunities",
+    "Apply through the official source link"
+   ],
+   "lines_hi": [
+    "आपके NGO के लिए funding opportunities देखिए",
+    "impact-connect.in पर Funding खोलिए",
+    "nonprofit funding opportunities एक जगह",
+    "हर opportunity के साथ official source link",
+    "apply करने से पहले official source ज़रूर देखिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-24",
+    "source": "https://impact-connect.in/funding",
+    "note": "Live page words: Browse nonprofit funding opportunities and official source links. Script repeats exactly that and sends viewers to the official source before applying."
+   },
+   "visualApproved": {
+    "at": "2026-10-24",
+    "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/40066436799",
+    "sha256": "c8727c5120086005b1223d74f6ab1d749c4158d6e03577b26bdd550f370d6b22",
+    "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 16.93s; contact-sheet plus settled full-size frames inspected - hook, cards 1-3 and logo end card all render in frame and legible; audio non-silent (mean -23.8 dB, max -3.9 dB); transcript matches reviewed Funding script exactly including official-source caution.",
+    "drive": "https://drive.google.com/file/d/1KdccIlrgQ5jyB76nmSYhkJvELHzk5O21/view",
+    "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
+   }
+  },
+  {
+   "day": 20,
+   "module": "CSR Opportunities",
+   "hook": "CSR projects and proposals, in one place",
+   "points": [
+    "Open CSR on impact-connect.in",
+    "Browse CSR information and proposal sources",
+    "Listings do not establish eligibility"
+   ],
+   "lines_hi": [
+    "CSR projects और proposals एक जगह देखिए",
+    "impact-connect.in पर CSR खोलिए",
+    "CSR information और published proposal sources मिलते हैं",
+    "याद रखिए, listing होना eligibility नहीं है",
+    "apply करने से पहले eligibility ज़रूर check कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-25",
+    "source": "https://impact-connect.in/csr",
+    "note": "Live page words: CSR information and published proposal sources. Listings and registration data do not establish eligibility. Script repeats exactly that caution."
+   },
+   "visualApproved": {
+    "at": "2026-10-25",
+    "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/40165521931",
+    "sha256": "7493d7da37a1b60b571c4e46e38c246b3744765a6d3424013a94e0aea23462fd",
+    "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 17.97s; contact-sheet plus settled full-size frames inspected - hook, cards 1-3 and logo end card all render in frame and legible; audio non-silent (mean -23.8 dB, max -4.0 dB); transcript matches reviewed CSR script exactly including eligibility caution.",
+    "drive": "https://drive.google.com/file/d/1KNBRQYvQwFhKL2pq71cAeU1ebVRnxtXW/view",
+    "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
+   }
+  },
+  {
+   "day": 21,
+   "module": "Schemes",
+   "hook": "Government schemes, in plain words",
+   "points": [
+    "Open Schemes on impact-connect.in",
+    "Welfare schemes from official sources",
+    "Apply on the official portal"
+   ],
+   "lines_hi": [
+    "सरकारी schemes अब सरल शब्दों में",
+    "impact-connect.in पर Schemes खोलिए",
+    "official sources की welfare schemes एक जगह",
+    "हर scheme reviewed source के साथ",
+    "apply करने से पहले official portal पर eligibility ज़रूर check कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-10-26",
+    "source": "https://impact-connect.in/schemes",
+    "note": "Live page words: Government schemes, in plain words. Welfare schemes from official sources, reviewed before listing. Check eligibility and apply on the official portal. Script repeats exactly that; source count omitted as a stale-able number."
+   },
+   "visualApproved": {
+    "at": "2026-10-26",
+    "run": "https://github.com/silasantosh/ic-video-engine/actions/runs/40274190480",
+    "sha256": "fa2331ccbbef4b1db774c01d4719c3ce0328bc32aada4aae2e02507f136008d9",
+    "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 17.2s; contact-sheet plus settled full-size frames inspected - hook, cards 1-3 and logo end card all render in frame and legible; audio non-silent (mean -24.2 dB, max -4.7 dB); transcript matches reviewed Schemes script exactly incl. official-portal eligibility caution (local whisper, platform transcription capped).",
+    "drive": "https://drive.google.com/file/d/1t_ssCkgtH82aHktkljEo5tTaxrmK4IqS/view",
+    "publishApproved": "Standing user grant, originals on his WhatsApp channel: 2026-10-05 20:53:49 IST 'YouTube and instagram 2 videos everyday is also not uploaded' + 20:54:44 IST 'Upload everyday even if I review or not'; reaffirmed 2026-10-07 20:30:20 IST 'Even your videos for YouTube and instagram is not working'. No per-day review required by the grant; visual QA gate applied per post."
+   }
+  },
+  {
+   "day": 22,
+   "module": "Disaster",
+   "hook": "Disaster alerts and needs, in one place",
+   "points": [
+    "Open Disaster on impact-connect.in",
+    "See alerts, needs and coordination info",
+    "Confirm details with official sources"
+   ],
+   "lines_hi": [
+    "आपातकालीन alerts और needs एक जगह",
+    "impact-connect.in पर Disaster खोलिए",
+    "emergency की alerts, needs और coordination जानकारी",
+    "हर जानकारी official source से verify कीजिए",
+    "emergency में official helpline और sources ही follow कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/disaster/",
+    "note": "Live page words: Alerts, needs and coordination during emergencies in India. Script repeats exactly that and sends viewers to official sources during emergencies."
+   }
+  },
+  {
+   "day": 23,
+   "module": "Companies",
+   "hook": "Check any company in the MCA list",
+   "points": [
+    "Open Companies on impact-connect.in",
+    "Look up a company by its 21-character CIN",
+    "Registration data is not CSR eligibility"
+   ],
+   "lines_hi": [
+    "कोई भी company MCA list में check कीजिए",
+    "impact-connect.in पर Companies खोलिए",
+    "21-character CIN डालकर company खोजिए",
+    "match का मतलब सिर्फ इतना - company exist करती है",
+    "registration data CSR eligibility का proof नहीं है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/companies/",
+    "note": "Live page: look up a company by its 21-character CIN in the MCA company list (2026 file, registrations up to June 2026); a match confirms the company exists. Page words: Registration data is not proof of CSR eligibility. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 24,
+   "module": "Blood Bank",
+   "hook": "Find blood donors near you",
+   "points": [
+    "Open Blood donor connect on impact-connect.in",
+    "Register donors privately",
+    "Medical eligibility is decided by qualified staff"
+   ],
+   "lines_hi": [
+    "blood donors और blood banks खोजिए",
+    "impact-connect.in पर Blood donor connect खोलिए",
+    "donor registration पूरी तरह private रहती है",
+    "requirements self-reported होती हैं, verify ज़रूर कीजिए",
+    "medical eligibility qualified staff ही तय करता है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/blood-bank/",
+    "note": "Live page words: Register donors privately and browse self-reported blood requirements. Medical eligibility is decided by qualified staff. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 25,
+   "module": "Library",
+   "hook": "Saved nonprofit references, by topic",
+   "points": [
+    "Open Library on impact-connect.in",
+    "Browse links by area and topic",
+    "Check details at the original source"
+   ],
+   "lines_hi": [
+    "nonprofit references topic-wise देखिए",
+    "impact-connect.in पर Library खोलिए",
+    "area और topic के हिसाब से saved links",
+    "ये saved references हैं, open calls की list नहीं",
+    "details original source पर ज़रूर check कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/library/",
+    "note": "Live page words: Browse links by area and topic. These are saved references, not a list of currently open calls. Check details at the original source. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 26,
+   "module": "Stories",
+   "hook": "Real stories, in plain words",
+   "points": [
+    "Open Stories on impact-connect.in",
+    "Read success stories and answers",
+    "How-to guides live in the Guide module"
+   ],
+   "lines_hi": [
+    "real success stories सरल शब्दों में",
+    "impact-connect.in पर Stories खोलिए",
+    "success stories और common questions के जवाब",
+    "app में नया क्या है, वो भी यहीं",
+    "how-to guides के लिए Guide module खोलिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/stories/",
+    "note": "Live page words: Real success stories, answers to common questions, and what is new in the app - written in plain words. How-to guides live in the Guide module. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 27,
+   "module": "Statistics",
+   "hook": "App usage, honestly counted",
+   "points": [
+    "Open Statistics on impact-connect.in",
+    "Only counts the app actually records",
+    "Zero means zero - nothing is estimated"
+   ],
+   "lines_hi": [
+    "app usage के आँकड़े, बिना estimate के",
+    "impact-connect.in पर Statistics खोलिए",
+    "सिर्फ वही counts जो app actually record करता है",
+    "अगर number यहाँ नहीं है, तो estimate नहीं किया गया",
+    "zero का मतलब सचमुच zero"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/statistics/",
+    "note": "Live page words: Only counts the app actually records. If a number is not here, it is not estimated. Zero means zero. Live numbers deliberately omitted from the script as stale-able."
+   }
+  },
+  {
+   "day": 28,
+   "module": "Service Providers",
+   "hook": "Find service providers for your NGO",
+   "points": [
+    "Open Service Providers on impact-connect.in",
+    "Nonprofits and providers agree on paid steps",
+    "Matching only - money never moves through the platform"
+   ],
+   "lines_hi": [
+    "अपने NGO के लिए service providers खोजिए",
+    "impact-connect.in पर Service Providers खोलिए",
+    "nonprofits और providers paid steps पर agree करते हैं",
+    "यह सिर्फ matching है, पैसा platform से नहीं चलता",
+    "agreement और payment details सीधे दोनों पक्ष तय करें"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/service-providers/",
+    "note": "Live page words: Nonprofits and service providers meet, agree on paid steps, and work together - matching only, money never moves through the platform. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 29,
+   "module": "Nonprofit Seva",
+   "hook": "A free website theme for Indian NGOs",
+   "points": [
+    "Open Nonprofit Seva on impact-connect.in",
+    "Free WordPress theme and plugins",
+    "Fill in your own details and publish"
+   ],
+   "lines_hi": [
+    "Indian nonprofits के लिए free WordPress theme",
+    "impact-connect.in पर Nonprofit Seva खोलिए",
+    "theme और plugins बिल्कुल free, WordPress.org पर",
+    "अपनी details भरिए, sample content हटाइए",
+    "publish से पहले खुद test ज़रूर कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/nonprofit-seva/",
+    "note": "Live page: free WordPress theme and plugins for Indian nonprofits, free on WordPress.org (theme needs WordPress 6.6+, PHP 7.4+); setup ends with test them yourself, then publish. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 30,
+   "module": "News",
+   "hook": "Government news for nonprofits",
+   "points": [
+    "Open News on impact-connect.in",
+    "Browse government news for nonprofits",
+    "Confirm on the official source"
+   ],
+   "lines_hi": [
+    "nonprofits के लिए सरकारी news एक जगह",
+    "impact-connect.in पर News खोलिए",
+    "sector से जुड़ी government updates देखिए",
+    "हर news के साथ source link",
+    "फैसला लेने से पहले official source confirm कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/news/",
+    "note": "Live page title: Government news for nonprofits. Page body is thin; script claims only browsing plus official-source confirmation, nothing more."
+   }
+  },
+  {
+   "day": 31,
+   "module": "Guide",
+   "hook": "12A: tax exemption for your NGO",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "12A exempts your NGO's surplus from income tax",
+    "Granted by the Income Tax Department"
+   ],
+   "lines_hi": [
+    "12A registration क्या है, सरल शब्दों में",
+    "impact-connect.in पर Guides खोलिए",
+    "12A से आपके NGO का surplus income tax से exempt",
+    "यह registration Income Tax Department देता है",
+    "apply करने से पहले latest rules portal पर देखिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide page words: 12A registration exempts your organisation's own surplus from income tax; granted by the Income Tax Department. Script repeats exactly that and points to the official portal."
+   }
+  },
+  {
+   "day": 32,
+   "module": "Guide",
+   "hook": "80G: deductions for your donors",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "80G lets donors claim a deduction",
+    "This makes fundraising easier"
+   ],
+   "lines_hi": [
+    "80G registration क्या है, जानिए",
+    "impact-connect.in पर Guides खोलिए",
+    "80G से donors को donation पर deduction मिलता है",
+    "इससे आपके लिए fundraising आसान होती है",
+    "दोनों registrations साथ में apply होती हैं"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide page words: 80G registration lets your donors claim a deduction on their donations, which makes fundraising much easier. Both are granted by the Income Tax Department and applied for together. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 33,
+   "module": "Guide",
+   "hook": "Documents for 12A and 80G",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Registration proof, PAN, deed and activity details",
+    "Keep accounts ready if you have them"
+   ],
+   "lines_hi": [
+    "12A और 80G के लिए documents तैयार रखिए",
+    "impact-connect.in पर Guides खोलिए",
+    "registration proof और NGO का PAN card ज़रूरी",
+    "memorandum या deed और activity details चाहिए",
+    "accounts हैं तो वो भी साथ रखिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide step 1: registration proof (trust deed, society certificate, or Section 8 incorporation), the NGO's PAN, memorandum or deed, activity details, and accounts if available. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 34,
+   "module": "Guide",
+   "hook": "File Form 104 for 12A and 80G",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "One form covers both 12A and 80G",
+    "New NGOs usually get 3-year provisional approval"
+   ],
+   "lines_hi": [
+    "12A और 80G के लिए Form 104 file कीजिए",
+    "impact-connect.in पर Guides खोलिए",
+    "income tax e-filing portal पर account बनाइए",
+    "एक ही form से दोनों applications हो जाती हैं",
+    "नए NGOs को आमतौर पर 3 साल का provisional approval मिलता है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide steps 2-3: register on incometax.gov.in; file Form 104 (called Form 10A before 1 April 2026); one form covers both; new organisations usually receive provisional approval first, valid for three years. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 35,
+   "module": "Guide",
+   "hook": "Regular registration: Form 105",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Apply for regular registration through Form 105",
+    "At least 6 months before the provisional period ends"
+   ],
+   "lines_hi": [
+    "provisional के बाद regular registration कीजिए",
+    "impact-connect.in पर Guides खोलिए",
+    "regular registration के लिए Form 105 file कीजिए",
+    "provisional period खत्म होने से 6 महीने पहले apply कीजिए",
+    "activities शुरू होने के 6 महीने के अंदर भी window है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide step 4: apply for regular registration through Form 105 (earlier Form 10AB) at least six months before the provisional period ends, and within six months of starting activities. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 36,
+   "module": "Guide",
+   "hook": "12A and 80G last five years",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Registrations are valid for five years",
+    "Renew through Form 105 before expiry"
+   ],
+   "lines_hi": [
+    "12A और 80G की validity 5 साल होती है",
+    "impact-connect.in पर Guides खोलिए",
+    "expiry से पहले Form 105 से renew कीजिए",
+    "gap न आए, इसका ध्यान रखिए",
+    "वरना exemption और donors के deduction दोनों रुकते हैं"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide step 5: registrations are valid for five years; renew through Form 105 before expiry so there is no gap in exemption or donor deductions. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 37,
+   "module": "Guide",
+   "hook": "80G receipts for your donors",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Issue receipts with your 80G approval number",
+    "File the donation statement each year"
+   ],
+   "lines_hi": [
+    "80G मिलने के बाद donors को receipt दीजिए",
+    "impact-connect.in पर Guides खोलिए",
+    "receipt पर अपना 80G approval number लिखिए",
+    "हर साल donation statement file कीजिए",
+    "Form 113, जिसे पहले Form 10BD कहते थे"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide step 6: issue donation receipts with the 80G approval number and file the donation statement (Form 113, earlier Form 10BD) each year. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 38,
+   "module": "Guide",
+   "hook": "Donating? Check the NGO's 80G first",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "80G lets you claim a deduction",
+    "Ask for a receipt with the 80G number"
+   ],
+   "lines_hi": [
+    "donation से पहले NGO का 80G check कीजिए",
+    "impact-connect.in पर Guides खोलिए",
+    "80G वाले NGO को donation पर deduction मिलता है",
+    "receipt पर 80G approval number ज़रूर लीजिए",
+    "latest rules income tax portal पर confirm कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/80g-12a/",
+    "note": "Guide: 80G lets donors claim a deduction; receipts need the 80G approval number. Donor-side framing drawn from the same guide text; portal confirmation caution repeated."
+   }
+  },
+  {
+   "day": 39,
+   "module": "Guide",
+   "hook": "CSR funds need CSR-1 registration",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Since April 2021, CSR funds need MCA registration",
+    "File Form CSR-1 online"
+   ],
+   "lines_hi": [
+    "CSR funds पाने के लिए CSR-1 ज़रूरी है",
+    "impact-connect.in पर Guides खोलिए",
+    "April 2021 से यह नियम लागू है",
+    "Ministry of Corporate Affairs में registration होता है",
+    "Form CSR-1 online file कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/csr-1/",
+    "note": "Guide: since April 2021 an organisation can receive CSR money only if registered with the MCA; register by filing Form CSR-1 online. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 40,
+   "module": "Guide",
+   "hook": "Who can file CSR-1",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Section 8, trust or society with 12A and 80G",
+    "Three-year track record needed"
+   ],
+   "lines_hi": [
+    "CSR-1 कौन file कर सकता है",
+    "impact-connect.in पर Guides खोलिए",
+    "Section 8 company, registered trust या society चाहिए",
+    "valid 12A और 80G registrations ज़रूरी",
+    "3 साल के similar work का track record चाहिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/csr-1/",
+    "note": "Guide step 1: Section 8 company, registered public trust or registered society with valid 12A and 80G and a three-year track record of similar work; company- or government-set-up entities are exempt from the track-record condition. Script repeats the main conditions."
+   }
+  },
+  {
+   "day": 41,
+   "module": "Guide",
+   "hook": "Documents for CSR-1",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Registration certificate, PAN and trustee details",
+    "Board resolution authorising one person"
+   ],
+   "lines_hi": [
+    "CSR-1 के लिए ये documents तैयार रखिए",
+    "impact-connect.in पर Guides खोलिए",
+    "registration certificate या trust deed और PAN",
+    "board members या trustees के नाम और details",
+    "एक person को authorize करने वाला board resolution"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/csr-1/",
+    "note": "Guide step 2: registration certificate or trust deed, the NGO's PAN, names and DIN or PAN of board members or trustees, and a board resolution authorising one person to file. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 42,
+   "module": "Guide",
+   "hook": "Fill Form CSR-1 offline first",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Download Form CSR-1 from mca.gov.in",
+    "Fill entity details and planned CSR activities"
+   ],
+   "lines_hi": [
+    "Form CSR-1 पहले offline भरिए",
+    "impact-connect.in पर Guides खोलिए",
+    "mca.gov.in से form download कीजिए",
+    "entity details और planned CSR activities लिखिए",
+    "board members की details सही-सही भरिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/csr-1/",
+    "note": "Guide step 3: download Form CSR-1 from the MCA portal and fill it offline - entity details, planned CSR activities, board members. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 43,
+   "module": "Guide",
+   "hook": "CSR-1 needs a professional's sign",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "A CA, CS or cost accountant must verify",
+    "You cannot file without Part B certification"
+   ],
+   "lines_hi": [
+    "CSR-1 पर professional की signature ज़रूरी है",
+    "impact-connect.in पर Guides खोलिए",
+    "practising CA, CS या cost accountant verify करता है",
+    "Part B certification mandatory है",
+    "बिना इसके form file नहीं हो सकता"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/csr-1/",
+    "note": "Guide step 4: a practising chartered accountant, company secretary or cost accountant must verify and digitally sign Part B; certification is mandatory. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 44,
+   "module": "Guide",
+   "hook": "Your CSR Registration Number",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "The portal generates your number on submission",
+    "Registration makes you eligible, not selected"
+   ],
+   "lines_hi": [
+    "submit करते ही CSR Registration Number मिलता है",
+    "impact-connect.in पर Guides खोलिए",
+    "यह number companies आपको verify करने में use करती हैं",
+    "registration का मतलब eligible होना है",
+    "funding partner companies खुद चुनती हैं"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/csr-1/",
+    "note": "Guide steps 5-6: on successful submission the portal generates the CSR Registration Number; registration makes you eligible, companies still choose their own partners. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 45,
+   "module": "Guide",
+   "hook": "First 12A and 80G, then CSR-1",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "CSR-1 needs valid 12A and 80G first",
+    "Then share your number with companies"
+   ],
+   "lines_hi": [
+    "पहले 12A और 80G, फिर CSR-1",
+    "impact-connect.in पर Guides खोलिए",
+    "CSR-1 के लिए valid 12A और 80G पहले चाहिए",
+    "order सही रखिए तो process आसान",
+    "number मिलने के बाद companies को बताइए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/csr-1/",
+    "note": "Guide: if you do not yet have 12A and 80G, start there first (cross-link to the 80G/12A guide); then share the registration number with companies. Script repeats that sequence."
+   }
+  },
+  {
+   "day": 46,
+   "module": "Guide",
+   "hook": "Foreign funds need FCRA first",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "FCRA registration or prior permission is required",
+    "Receiving without it is a serious offence"
+   ],
+   "lines_hi": [
+    "विदेश से funds लेने से पहले FCRA चाहिए",
+    "impact-connect.in पर Guides खोलिए",
+    "FCRA registration या prior permission ज़रूरी",
+    "Ministry of Home Affairs से मिलता है",
+    "बिना इसके foreign funds लेना serious offence है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide: FCRA registration (or prior permission) from the Ministry of Home Affairs is needed before legally receiving any foreign contribution; receiving without it is a serious offence. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 47,
+   "module": "Guide",
+   "hook": "FCRA: two routes",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Regular registration or prior permission",
+    "Prior permission fits younger organisations"
+   ],
+   "lines_hi": [
+    "FCRA के दो routes हैं",
+    "impact-connect.in पर Guides खोलिए",
+    "regular registration या prior permission",
+    "नए organisations prior permission ले सकते हैं",
+    "वो specific donor और project के लिए होता है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide step 1: regular registration needs about three years of existence; younger organisations can ask for prior permission for a specific donor and project. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 48,
+   "module": "Guide",
+   "hook": "Regular FCRA registration conditions",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "About three years of existence needed",
+    "At least fifteen lakh spent on core activities"
+   ],
+   "lines_hi": [
+    "regular FCRA registration की conditions जानिए",
+    "impact-connect.in पर Guides खोलिए",
+    "करीब 3 साल का existence चाहिए",
+    "core activities पर कम से कम 15 lakh rupees खर्च",
+    "conditions पूरी हों तभी apply कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide step 1: regular registration needs about three years of existence and at least fifteen lakh rupees spent on core activities over those years. Script repeats the guide's stated figures."
+   }
+  },
+  {
+   "day": 49,
+   "module": "Guide",
+   "hook": "The FCRA bank account",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Open the designated account before applying",
+    "SBI Main Branch, New Delhi"
+   ],
+   "lines_hi": [
+    "FCRA के लिए designated bank account चाहिए",
+    "impact-connect.in पर Guides खोलिए",
+    "SBI Main Branch New Delhi में account खुलवाइए",
+    "सारे foreign contributions इसी account में आएंगे",
+    "apply करने से पहले यह काम पूरा कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide step 2: open the designated FCRA bank account at the State Bank of India Main Branch in New Delhi before applying; all foreign contributions must land there. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 50,
+   "module": "Guide",
+   "hook": "Documents for FCRA",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Three years of reports and audited financials",
+    "Prior permission needs a donor commitment letter"
+   ],
+   "lines_hi": [
+    "FCRA के लिए ये documents चाहिए",
+    "impact-connect.in पर Guides खोलिए",
+    "registration certificate और 3 साल की activity reports",
+    "audited financial statements ज़रूरी हैं",
+    "prior permission के लिए donor का commitment letter"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide step 3: registration certificate, three years of activity reports, audited financial statements, office-bearer details, and for prior permission a commitment letter from the foreign donor. Script repeats the main items."
+   }
+  },
+  {
+   "day": 51,
+   "module": "Guide",
+   "hook": "Apply for FCRA online",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Apply at fcraonline.nic.in",
+    "The ministry may inspect or ask questions"
+   ],
+   "lines_hi": [
+    "FCRA application online होती है",
+    "impact-connect.in पर Guides खोलिए",
+    "fcraonline.nic.in पर prescribed form से apply कीजिए",
+    "ministry inspect या questions पूछ सकती है",
+    "पहली filing में professional help लेना ठीक रहेगा"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide step 4: apply online at fcraonline.nic.in with the prescribed form and fee; the ministry may inspect or ask questions. Closing line repeats the guide's advice to consider professional help for a first filing."
+   }
+  },
+  {
+   "day": 52,
+   "module": "Guide",
+   "hook": "FCRA lasts five years",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Registration is valid for five years",
+    "Renewal opens one year before expiry"
+   ],
+   "lines_hi": [
+    "FCRA registration 5 साल valid रहता है",
+    "impact-connect.in पर Guides खोलिए",
+    "renewal window expiry से 1 साल पहले खुलती है",
+    "आखिरी महीने का इंतज़ार न कीजिए",
+    "समय पर renew कीजिए ताकि gap न आए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide step 5: registration is valid for five years; the renewal window opens one year before expiry; do not wait for the last month. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 53,
+   "module": "Guide",
+   "hook": "File Form FC-4 every year",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "File the annual return by 31 December",
+    "File even if you received nothing"
+   ],
+   "lines_hi": [
+    "हर साल Form FC-4 file कीजिए",
+    "impact-connect.in पर Guides खोलिए",
+    "annual return की deadline 31 December",
+    "कुछ receive न हुआ हो तब भी file करना है",
+    "bank और utilisation records साफ रखिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/fcra/",
+    "note": "Guide step 6: file the annual return (Form FC-4) by 31 December every year, even if nothing was received; keep bank and utilisation records clean. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 54,
+   "module": "Guide",
+   "hook": "Three ways to register an NGO",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Trust, society or Section 8 company",
+    "All three can later get 12A, 80G and FCRA"
+   ],
+   "lines_hi": [
+    "NGO register करने के 3 तरीके हैं",
+    "impact-connect.in पर Guides खोलिए",
+    "trust, society या Section 8 company",
+    "trust सबसे simple, Section 8 सबसे strong governance",
+    "तीनों में बाद में 12A, 80G, FCRA possible है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/registration/",
+    "note": "Guide intro: most Indian nonprofits register as a trust, society or Section 8 company; any of them can later apply for 12A, 80G and FCRA. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 55,
+   "module": "Guide",
+   "hook": "Registering as a trust",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Two or more trustees and a trust deed",
+    "Register at the sub-registrar office"
+   ],
+   "lines_hi": [
+    "trust से register करना सबसे simple है",
+    "impact-connect.in पर Guides खोलिए",
+    "2 या ज़्यादा trustees और एक trust deed चाहिए",
+    "deed में objectives और trustee details लिखिए",
+    "अपने state के sub-registrar office में register कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/registration/",
+    "note": "Guide steps 1-2: a trust needs two or more trustees and a trust deed with objectives and trustee details, registered at the sub-registrar office in your state. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 56,
+   "module": "Guide",
+   "hook": "Registering as a society",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "At least seven founding members",
+    "File with the registrar of societies"
+   ],
+   "lines_hi": [
+    "society membership-driven groups के लिए ठीक है",
+    "impact-connect.in पर Guides खोलिए",
+    "कम से कम 7 founding members चाहिए",
+    "memorandum और rules and regulations तैयार कीजिए",
+    "state के registrar of societies में file कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/registration/",
+    "note": "Guide steps 1 and 3: a society needs at least seven founding members with a memorandum and rules, filed with the state's registrar of societies. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 57,
+   "module": "Guide",
+   "hook": "Section 8 company",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Incorporate through the MCA with SPICe+",
+    "Strongest governance, more compliance"
+   ],
+   "lines_hi": [
+    "Section 8 company MCA के through बनती है",
+    "impact-connect.in पर Guides खोलिए",
+    "SPICe+ incorporation form से apply कीजिए",
+    "funders और companies इसे ज़्यादा पसंद करते हैं",
+    "compliance ज़्यादा है, यह ध्यान रखिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/registration/",
+    "note": "Guide step 4: Section 8 is incorporated through the MCA portal using SPICe+; it takes longer and has more annual compliance, but funders and companies often prefer it. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 58,
+   "module": "Guide",
+   "hook": "After registration: PAN and bank",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Apply for a PAN in the NGO's name",
+    "Open a bank account before accepting donations"
+   ],
+   "lines_hi": [
+    "registration के बाद ये 2 काम पहले कीजिए",
+    "impact-connect.in पर Guides खोलिए",
+    "organisation के नाम पर PAN apply कीजिए",
+    "फिर NGO के नाम से bank account खोलिए",
+    "donations लेने से पहले यह ज़रूरी है"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/registration/",
+    "note": "Guide step 5: after registration, apply for a PAN in the organisation's name and open a bank account before accepting any donations. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 59,
+   "module": "Guide",
+   "hook": "The right order after registering",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "12A and 80G for tax benefits",
+    "FCRA only for foreign funds"
+   ],
+   "lines_hi": [
+    "registration के बाद सही order जानिए",
+    "impact-connect.in पर Guides खोलिए",
+    "tax benefits के लिए 12A और 80G कीजिए",
+    "FCRA तभी, जब foreign funds लेने हों",
+    "step by step आगे बढ़िए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/registration/",
+    "note": "Guide step 6: sequence the rest - 12A and 80G for tax benefits, FCRA only when you plan to receive foreign funds. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 60,
+   "module": "Guide",
+   "hook": "Trust, society or Section 8?",
+   "points": [
+    "Open Guides on impact-connect.in",
+    "Match the form to your group",
+    "Check the state registrar or MCA"
+   ],
+   "lines_hi": [
+    "कौन सा form आपके लिए सही है",
+    "impact-connect.in पर Guides खोलिए",
+    "trust simple, society membership groups के लिए",
+    "Section 8 strong governance signal देता है",
+    "process और fees state के हिसाब से बदलते हैं"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/guides/registration/",
+    "note": "Guide: a trust is the simplest, a society suits membership-driven groups, Section 8 gives the strongest governance signal; processes and fees vary by state. Script repeats exactly that."
+   }
+  },
+  {
+   "day": 61,
+   "module": "How-to",
+   "hook": "How to check an NGO before giving",
+   "points": [
+    "Open Donate on impact-connect.in",
+    "Check the original organisation first",
+    "Impact Connect does not process donations"
+   ],
+   "lines_hi": [
+    "donation से पहले NGO check कैसे करें",
+    "impact-connect.in पर Donate खोलिए",
+    "giving routes देखिए, फिर original organisation verify कीजिए",
+    "Impact Connect donations process नहीं करता",
+    "receipt और registration details खुद confirm कीजिए"
+   ],
+   "reviewed": {
+    "date": "2026-12-01",
+    "source": "https://impact-connect.in/donate/",
+    "note": "Donate page words: Explore giving routes and check the original organisation before making a donation. Impact Connect does not process donations. Script repeats exactly that; first how-to entry per the calendar plan (days 61-90: how-to and recaps)."
+   }
   }
+ ],
+ "tts": {
+  "short": {
+   "speaker": "shreya",
+   "language": "hi-IN"
+  },
+  "lesson": {
+   "speaker": "shubh",
+   "language": "hi-IN"
+  },
+  "model": "bulbul:v3",
+  "sampleRate": 24000
+ }
 }
