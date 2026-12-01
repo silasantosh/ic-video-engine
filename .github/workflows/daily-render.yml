@@ -1,3 +1,4 @@
+# Daily video render
 name: Daily video render
 
 # 12:30 PM IST short = 07:00 UTC (18:30 lesson slot on hold)
@@ -162,7 +163,7 @@ jobs:
       - name: Commit usage counter
         if: steps.duplicate.outputs.skip != 'true'
         run: |
-          git config user.name "ic-video-engine[bot]"
+          git config user.name "in-media-engine[bot]"
           git config user.email "actions@github.com"
           git add usage/usage.json
           git commit -m "usage: day ${{ steps.pick.outputs.day }} ${{ steps.pick.outputs.type }} [skip ci]" || true
