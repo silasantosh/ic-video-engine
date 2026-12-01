@@ -1,3 +1,4 @@
+# Private probono narration
 name: Private Probono narration
 on: workflow_dispatch
 permissions:
@@ -25,7 +26,7 @@ jobs:
           const r=await fetch('https://api.sarvam.ai/text-to-speech',{method:'POST',headers:{'api-subscription-key':process.env.SARVAM_API_KEY,'content-type':'application/json'},body:JSON.stringify({text,target_language_code:'hi-IN',speaker:'shreya',model:'bulbul:v3',speech_sample_rate:24000,enable_preprocessing:true})});if(!r.ok)throw Error('TTS HTTP '+r.status);const j=await r.json();if(!j.audios?.[0])throw Error('No audio');fs.mkdirSync('draft-audio',{recursive:true});fs.writeFileSync('draft-audio/probono.mp3',Buffer.from(j.audios[0],'base64'));u.total_chars+=text.length;u.total_requests++;u.log.push({ts:new Date().toISOString(),day:10,type:'private-correction',chars:text.length});fs.writeFileSync('usage/usage.json',JSON.stringify(u,null,2)+'\n');
           JS
           node /tmp/voice.mjs
-          git config user.name 'ic-video-engine[bot]'
+          git config user.name 'in-media-engine[bot]'
           git config user.email 'actions@github.com'
           git add usage/usage.json
           git commit -m 'usage: private Probono correction [skip ci]'
