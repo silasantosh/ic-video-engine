@@ -1281,6 +1281,13 @@
     "date": "2026-12-01",
     "source": "https://impact-connect.in/guides/registration/",
     "note": "Guide step 5: after registration, apply for a PAN in the organisation's name and open a bank account before accepting any donations. Script repeats exactly that."
+   },
+   "visualApproved": {
+    "at": "2026-12-02",
+    "run": "https://github.com/silasantosh/in-media-engine/actions/runs/46810040727",
+    "sha256": "a0c0ad1129c575f2aa861abbd36a54bbcb044b664709ad17c933c052f05e1835",
+    "note": "Actual voiced MP4 QA: 1080x1920 yuv420p color_range=tv 30fps 16.4s h264+aac; frames inspected - hook (After registration: PAN and bank) and point cards render in frame and legible; audio non-silent (mean -23.8 dB, max -3.9 dB); on-video text matches the reviewed day 58 script.",
+    "publishApproved": "Standing user grant, originals verified on his WhatsApp channel: 2026-10-05 20:53:49 IST and 20:54:44 IST 'Upload everyday even if I review or not'. Re-approved via main relay 2026-12-02 13:16 IST. Visual QA gate applied per post."
    }
   },
   {
